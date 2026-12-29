@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aburto & Asoc. | Ingeniería y Construcción</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #f59e0b;
+            --bg-light: #f8fafc;
+            --text-main: #334155;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-main);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .fade-in {
+            animation: fadeInAnimation 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInAnimation {
+            from { opacity: 0; transform: translateY(25px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ===== NAVBAR CLARA ===== */
+        .navbar {
+            background: #ffffff !important; 
+            padding: 0.8rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid #d97706;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06); 
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-img {
+            height: 48px !important;
+            width: auto !important;
+            object-fit: contain;
+            background: transparent !important; 
+            padding: 0;
+            border: none !important; 
+        }
+
+        .logo-text-wrap {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+
+        .brand-name {
+            color: #0f172a !important; 
+            font-weight: 800;
+            font-size: 1.1rem;
+            letter-spacing: -0.3px;
+        }
+
+        .brand-sub {
+            color: #d97706 !important; 
+            font-weight: 600;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 22px;
+            margin: 0;
+            padding: 0;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #475569 !important; 
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #d97706 !important; 
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(rgba(17, 24, 39, 0.75), rgba(17, 24, 39, 0.75)), url('./img/obragruesa.png') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 8rem 1rem;
+            border-bottom: 3px solid var(--accent);
+        }
+
+        .hero-content h2 { font-size: 2.8rem; margin-bottom: 1rem; color: #ffffff; }
+        .hero-content p { font-size: 1.2rem; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto; color: #cbd5e1; }
+        
+        .btn-primary {
+            background: var(--accent);
+            color: var(--primary);
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+            display: inline-block;
+        }
+
+        .btn-primary:hover { background: #d97706; transform: translateY(-2px); }
+
+        .section { padding: 5rem 0; }
+        .section-title { text-align: center; margin-bottom: 3rem; font-size: 2.2rem; color: var(--primary); }
+
+        /* ===== SERVICIOS ===== */
+        .grid-services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2.5rem 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.04);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-top: 4px solid var(--accent);
+        }
+
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.08); }
+        .card i { font-size: 2.5rem; color: var(--accent); margin-bottom: 1.2rem; }
+        .card h3 { margin-bottom: 0.8rem; color: var(--primary); }
+
+        /* ===== CALCULADOR ===== */
+        .calculator-box {
+            background: white;
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        .calc-group { margin-bottom: 1.5rem; }
+        .calc-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+        .calc-group input, .calc-group select {
+            width: 100%; padding: 0.8rem; border: 1px solid var(--border-color); border-radius: 6px; font-size: 1rem;
+        }
+
+        .calc-result {
+            background: #f1f5f9; padding: 1.2rem; border-radius: 6px; text-align: center; font-size: 1.25rem; font-weight: bold; color: var(--primary); margin-top: 1.5rem;
+        }
+
+        /* ===== GALERÍA ===== */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery-item {
+            position: relative; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); height: 250px; background: #e2e8f0;
+        }
+
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+        .gallery-item:hover img { transform: scale(1.05); }
+
+        .gallery-overlay {
+            position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(15, 23, 42, 0.9)); color: white; padding: 1.5rem 1rem 1rem;
+        }
+
+        /* ===== FAQ ===== */
+        .faq-container { max-width: 750px; margin: 0 auto; }
+        .faq-item {
+            background: white; margin-bottom: 1rem; border-radius: 8px; border: 1px solid var(--border-color); overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+        .faq-question { padding: 1.2rem 1.5rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; color: var(--primary); }
+        .faq-answer { padding: 0 1.5rem 1.2rem; color: var(--text-main); font-size: 0.95rem; display: none; }
+        .faq-item.active .faq-answer { display: block; }
+
+        /* ===== CONTACTO ===== */
+        .bg-white { background-color: #ffffff; }
+        .contact-form {
+            max-width: 650px; margin: 0 auto; background: #ffffff; padding: 2.5rem; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+        }
+        .form-group { margin-bottom: 1.2rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+        .form-group input, .form-group textarea {
+            width: 100%; padding: 0.8rem; border: 1px solid var(--border-color); border-radius: 6px;
+        }
+
+        /* ===== WHATSAPP Y PERFIL ===== */
+        .whatsapp-float {
+            position: fixed; bottom: 25px; right: 25px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: 0 4px 10px rgba(0,0,0,0.2); z-index: 100; transition: transform 0.3s; text-decoration: none;
+        }
+        .whatsapp-float:hover { transform: scale(1.1); }
+        
+        .profile-pic {
+            width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent); margin-bottom: 0.8rem; box-shadow: 0 4px 10px rgba(0,0,0,0.1); display: block; margin-left: auto; margin-right: auto;
+        }
+
+        .footer { background: var(--primary); color: #94a3b8; text-align: center; padding: 2rem 0; }
+
+        /* ===== ADAPTACIÓN PARA CELULARES (DISEÑO RESPONSIVO) ===== */
+        @media (max-width: 768px) {
+            .nav-container { flex-direction: column; gap: 15px; }
+            .nav-links { flex-wrap: wrap; justify-content: center; gap: 12px; font-size: 0.85rem; }
+            .hero-content h2 { font-size: 1.8rem; }
+            .hero-content p { font-size: 1rem; }
+            .hero { padding: 4rem 1rem; }
+            .section { padding: 3rem 0; }
+            .profile-pic { width: 100px; height: 100px; }
+            .whatsapp-float { width: 50px; height: 50px; font-size: 1.8rem; bottom: 15px; right: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-container">
+                <img src="img/LOGO.png" alt="Aburto & Asoc." class="logo-img">
+                <div class="logo-text-wrap">
+                    <span class="brand-name">Aburto & Asoc.</span>
+                    <span class="brand-sub">Ingeniería y Construcción</span>
+                </div>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#calculadora">Calculadora</a></li>
+                    <li><a href="#planos">Planos y Obras</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="inicio" class="hero fade-in">
+        <div class="hero-content">
+            <h2>Excelencia en Ingeniería y Construcción</h2>
+            <p>Especialistas en cálculo estructural, edificación residencial, remodelaciones industriales y supervisión técnica de obras.</p>
+            <a href="#contacto" class="btn-primary">Solicitar Cotización</a>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="container section">
+        <h2 class="section-title">Mis Servicios Profesionales</h2>
+        <div class="grid-services">
+            <div class="card fade-in">
+                <i class="fa-solid fa-compass-drafting"></i>
+                <h3>Dibujo Técnico y Planos As-Built</h3>
+                <p>Modelado y desarrollo de planos en AutoCAD 2D/3D y Revit. Especialista en esquemas unilineales, cuadros de carga, corrientes débiles y especificaciones técnicas (EETT).</p>
+            </div>
+            <div class="card fade-in">
+                <i class="fa-solid fa-calculator"></i>
+                <h3>Cubicaciones y Presupuestos</h3>
+                <p>Elaboración de propuestas técnicas, cálculos detallados, valorización de costos y cubicación exacta de materiales para optimizar los recursos de su proyecto.</p>
+            </div>
+            <div class="card fade-in">
+                <i class="fa-solid fa-helmet-safety"></i>
+                <h3>Supervisión en Terreno</h3>
+                <p>Control de avances semanales, coordinación de contratistas, informes de estado y aseguramiento estricto de especificaciones técnicas y normativas de seguridad.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculador -->
+    <section id="calculadora" class="section bg-white">
+        <div class="container">
+            <h2 class="section-title">Estimador Rápido de Costos</h2>
+            <div class="calculator-box fade-in">
+                <div class="calc-group">
+                    <label for="metraje">Superficie estimada (Metros Cuadrados - m²):</label>
+                    <input type="number" id="metraje" placeholder="Ej. 100" min="1" value="80">
+                </div>
+                <div class="calc-group">
+                    <label for="tipoObra">Tipo de Proyecto:</label>
+                    <select id="tipoObra">
+                        <option value="450000">Edificación Habitacional Estándar</option>
+                        <option value="600000">Edificación Habitacional Terminaciones Premium</option>
+                        <option value="350000">Remodelación / Ampliación</option>
+                        <option value="500000">Galpón / Estructura Metálica</option>
+                    </select>
+                </div>
+                <div class="calc-group">
+                    <label for="moneda">Moneda de Visualización:</label>
+                    <select id="moneda" onchange="calcularPresupuesto()">
+                        <option value="CLP">Pesos Chilenos (CLP)</option>
+                        <option value="UF">Unidad de Fomento (UF)</option>
+                    </select>
+                </div>
+                <button type="button" class="btn-primary" style="width: 100%;" onclick="calcularPresupuesto()">Calcular Estimación</button>
+                <div class="calc-result" id="resultadoCalc">
+                    Presupuesto Estimado: $--
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="planos" class="container section">
+        <h2 class="section-title">Planos Técnicos y Obras Ejecutadas</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="img/plano1.png" alt="Plano Estructural" onerror="this.src='https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=600&q=80'">
+                <div class="gallery-overlay">
+                    <h3>Cálculo y Diseño Estructural</h3>
+                    <p>Plano técnico y cubicación</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/plano2.png" alt="Plano Arquitectónico" onerror="this.src='https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80'">
+                <div class="gallery-overlay">
+                    <h3>Plano Arquitectónico</h3>
+                    <p>Distribución y plantas</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="img/obra1.jpg" alt="Edificación en Terreno" onerror="this.src='https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=600&q=80'">
+                <div class="gallery-overlay">
+                    <h3>Ejecución en Terreno</h3>
+                    <p>Supervisión de obra gruesa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section bg-white">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes (FAQ)</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Cuáles son los plazos estimados de entrega para una edificación?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Los plazos varían según los metros cuadrados y la complejidad de la obra gruesa. Un proyecto habitacional estándar suele tomar entre 4 a 8 meses desde la aprobación de los permisos y cubicaciones iniciales.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Asesoran en la obtención de permisos de edificación municipal?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Sí, contamos con profesionales colegiados que realizan el levantamiento técnico, cálculo estructural y la gestión completa de documentación ante las Direcciones de Obras Municipales (DOM).
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Qué tipo de garantías ofrecen en las construcciones y remodelaciones?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Ofrecemos garantía formal ante cualquier eventualidad estructural bajo normativa vigente, además de un estricto control de calidad e inspección técnica en cada etapa de la ejecución.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section">
+        <div class="container">
+            <h2 class="section-title">Hablemos de su Proyecto</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" placeholder="Ingrese su nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" placeholder="correo@ejemplo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Detalles del Proyecto / Metraje / Requerimientos</label>
+                    <textarea id="mensaje" rows="4" placeholder="Describa los detalles de la obra..." required></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%;">Enviar Mensaje</button>
+            </form>
+            <div id="formResponse" style="margin-top: 15px; text-align: center; font-weight: bold; color: #047857;"></div>
+        </div>
+    </section>
+
+    <!-- Foto y Perfil -->
+    <div style="padding: 2.5rem 0; text-align: center;">
+        <img src="img/fotofondo.png" alt="Diego Aburto" class="profile-pic">
+        <h3 style="color: var(--primary); font-size: 1.3rem; margin-bottom: 0.2rem;">Diego Aburto Cuevas</h3>
+        <p style="color: var(--accent); font-weight: 600; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.5px; margin: 0;">Técnico en Construcción</p>
+    </div>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/56944089571" target="_blank" class="whatsapp-float" title="Cotiza tu proyecto por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 - Aburto & Asoc. Ingeniería y Construcción.</p>
+        <p style="margin-top: 5px; color: #cbd5e1; font-weight: 500;">
+            <i class="fa-solid fa-globe" style="margin-right: 5px;"></i> www.aburtoyasoc.cl
+        </p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        function calcularPresupuesto() {
+            const m2 = parseFloat(document.getElementById('metraje').value) || 0;
+            const precioM2CLP = parseFloat(document.getElementById('tipoObra').value) || 0;
+            const moneda = document.getElementById('moneda').value;
+            const valorUF = 41162.73; 
+
+            const totalCLP = m2 * precioM2CLP;
+            const resultadoDiv = document.getElementById('resultadoCalc');
+
+            if (moneda === 'UF') {
+                const totalUF = totalCLP / valorUF;
+                resultadoDiv.textContent = `Presupuesto Estimado: ${totalUF.toLocaleString('es-CL', {maximumFractionDigits: 2})} UF*`;
+            } else {
+                resultadoDiv.textContent = `Presupuesto Estimado: $${totalCLP.toLocaleString('es-CL')} CLP*`;
+            }
+        }
+
+        window.onload = calcularPresupuesto;
+        document.getElementById('metraje').addEventListener('input', calcularPresupuesto);
+        document.getElementById('tipoObra').addEventListener('change', calcularPresupuesto);
+
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                const parent = item.parentElement;
+                parent.classList.toggle('active');
+            });
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const responseDiv = document.getElementById('formResponse');
+            responseDiv.style.color = '#16a34a';
+            responseDiv.textContent = '¡Mensaje enviado con éxito! Nos pondremos en contacto pronto.';
+            document.getElementById('contactForm').reset();
+        });
+    </script>
+</body>
+</html>
