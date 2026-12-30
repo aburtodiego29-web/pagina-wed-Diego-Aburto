@@ -3,253 +3,1431 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aburto & Asoc. | Ingeniería y Construcción</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Diego Aburto Cuevas | Técnico en Construcción · CAD 3D · Python</title>
+    <meta name="description" content="Portafolio profesional y CV de Diego Francisco Aburto Cuevas — Técnico en Construcción (CFT AIEP), estudiante de Ingeniería en Construcción (UNAB), proyectista CAD/BIM y desarrollador de automatizaciones en Python.">
+    <meta property="og:title" content="Diego Aburto Cuevas | Portafolio & CV Profesional">
+    <meta property="og:description" content="Planimetría CAD 2D/3D, Fusion 360, Revit BIM, Oficina Técnica y Automatización Python. Descarga CVs y Portafolio en PDF.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         :root {
-            --primary: #0f172a;
-            --accent: #f59e0b;
-            --bg-light: #f8fafc;
-            --text-main: #334155;
-            --border-color: #e2e8f0;
+            --navy-950: #09101d;
+            --navy-900: #0f172a;
+            --navy-800: #162238;
+            --navy-700: #1f3150;
+            --amber-500: #f59e0b;
+            --amber-400: #fbbf24;
+            --amber-600: #d97706;
+            --emerald-500: #10b981;
+            --slate-50: #f8fafc;
+            --slate-100: #f1f5f9;
+            --slate-200: #e2e8f0;
+            --slate-300: #cbd5e1;
+            --slate-400: #94a3b8;
+            --slate-500: #64748b;
+            --slate-600: #475569;
+            --slate-700: #334155;
+            --slate-900: #0f172a;
+            --radius: 14px;
+            --radius-sm: 10px;
+            --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.05);
+            --shadow-md: 0 12px 30px rgba(15, 23, 42, 0.08);
+            --shadow-lg: 0 24px 60px rgba(9, 16, 29, 0.25);
         }
 
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
-        body {
-            color: var(--text-main);
-            background-color: var(--bg-light);
-            line-height: 1.6;
+        html {
             scroll-behavior: smooth;
         }
 
+        body {
+            font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: var(--slate-50);
+            color: var(--slate-700);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+            letter-spacing: -0.02em;
+        }
+
+        .mono {
+            font-family: 'JetBrains Mono', ui-monospace, monospace;
+        }
+
         .container {
-            width: 90%;
-            max-width: 1100px;
+            width: 92%;
+            max-width: 1180px;
             margin: 0 auto;
         }
 
-        .fade-in {
-            animation: fadeInAnimation 0.8s ease-out forwards;
-        }
-
-        @keyframes fadeInAnimation {
-            from { opacity: 0; transform: translateY(25px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* ===== NAVBAR CLARA ===== */
+        /* ===== NAVBAR ===== */
         .navbar {
-            background: #ffffff !important; 
-            padding: 0.8rem 0;
             position: sticky;
             top: 0;
             z-index: 1000;
-            border-bottom: 3px solid #d97706;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.06); 
+            background: rgba(9, 16, 29, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
 
-        .nav-container {
+        .nav-inner {
             display: flex;
+            align-items: center;
             justify-content: space-between;
-            align-items: center;
+            height: 70px;
         }
 
-        .logo-container {
+        .brand {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 11px;
             text-decoration: none;
+            color: #fff;
         }
 
-        .logo-img {
-            height: 48px !important;
-            width: auto !important;
+        .brand img {
+            height: 40px;
+            width: auto;
             object-fit: contain;
-            background: transparent !important; 
-            padding: 0;
-            border: none !important; 
+            background: #fff;
+            border-radius: 8px;
+            padding: 3px;
         }
 
-        .logo-text-wrap {
+        .brand-text {
             display: flex;
             flex-direction: column;
-            line-height: 1.2;
+            line-height: 1.15;
         }
 
         .brand-name {
-            color: #0f172a !important; 
-            font-weight: 800;
-            font-size: 1.1rem;
-            letter-spacing: -0.3px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            font-size: 1rem;
+            color: #ffffff;
         }
 
         .brand-sub {
-            color: #d97706 !important; 
-            font-weight: 600;
-            font-size: 0.75rem;
+            font-size: 0.7rem;
+            color: var(--amber-400);
             text-transform: uppercase;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.08em;
+            font-weight: 600;
         }
 
         .nav-links {
             list-style: none;
             display: flex;
-            gap: 22px;
-            margin: 0;
-            padding: 0;
             align-items: center;
+            gap: 22px;
         }
 
         .nav-links a {
-            color: #475569 !important; 
+            color: var(--slate-300);
             text-decoration: none;
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: color 0.3s;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s;
         }
 
         .nav-links a:hover {
-            color: #d97706 !important; 
+            color: var(--amber-400);
         }
 
-        /* ===== HERO SECTION ===== */
+        .nav-cta {
+            background: var(--amber-500);
+            color: var(--navy-950) !important;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-weight: 700 !important;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            transition: transform 0.2s, background 0.2s !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--amber-400);
+            transform: translateY(-1px);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #fff;
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            font-size: 1.15rem;
+            cursor: pointer;
+        }
+
+        /* ===== HERO ===== */
         .hero {
-            background: linear-gradient(rgba(17, 24, 39, 0.75), rgba(17, 24, 39, 0.75)), url('./img/obragruesa.png') no-repeat center center/cover;
-            color: white;
-            text-align: center;
-            padding: 8rem 1rem;
-            border-bottom: 3px solid var(--accent);
+            position: relative;
+            background:
+                radial-gradient(circle at 80% 20%, rgba(245, 158, 11, 0.14), transparent 42%),
+                radial-gradient(circle at 15% 85%, rgba(56, 189, 248, 0.10), transparent 38%),
+                linear-gradient(160deg, var(--navy-950) 0%, var(--navy-900) 58%, var(--navy-800) 100%);
+            color: #fff;
+            padding: 4.5rem 0 4rem;
+            overflow: hidden;
+            border-bottom: 3px solid var(--amber-500);
         }
 
-        .hero-content h2 { font-size: 2.8rem; margin-bottom: 1rem; color: #ffffff; }
-        .hero-content p { font-size: 1.2rem; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto; color: #cbd5e1; }
-        
-        .btn-primary {
-            background: var(--accent);
-            color: var(--primary);
-            padding: 0.8rem 1.8rem;
-            border: none;
-            border-radius: 6px;
-            font-weight: bold;
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+            background-size: 38px 38px;
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1.35fr 0.85fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0.4rem 0.9rem;
+            border-radius: 999px;
+            background: rgba(16, 185, 129, 0.14);
+            border: 1px solid rgba(16, 185, 129, 0.38);
+            color: #6ee7b7;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 1.25rem;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--emerald-500);
+            box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.65); }
+            70% { box-shadow: 0 0 0 9px rgba(16, 185, 129, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+
+        .hero-eyebrow {
+            font-size: 0.82rem;
+            color: var(--amber-400);
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.15rem, 4.4vw, 3.35rem);
+            line-height: 1.08;
+            color: #ffffff;
+            margin-bottom: 0.85rem;
+        }
+
+        .hero h1 span {
+            color: var(--amber-400);
+        }
+
+        .hero-role {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #e2e8f0;
+            margin-bottom: 1rem;
+        }
+
+        .hero-desc {
+            font-size: 0.98rem;
+            color: var(--slate-300);
+            max-width: 600px;
+            margin-bottom: 1.85rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 1.85rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 0.82rem 1.35rem;
+            border-radius: 10px;
+            font-size: 0.92rem;
+            font-weight: 700;
             text-decoration: none;
             cursor: pointer;
-            transition: background 0.3s, transform 0.2s;
-            display: inline-block;
+            border: 1px solid transparent;
+            transition: transform 0.2s, background 0.2s, border-color 0.2s, box-shadow 0.2s;
         }
 
-        .btn-primary:hover { background: #d97706; transform: translateY(-2px); }
-
-        .section { padding: 5rem 0; }
-        .section-title { text-align: center; margin-bottom: 3rem; font-size: 2.2rem; color: var(--primary); }
-
-        /* ===== SERVICIOS ===== */
-        .grid-services {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
+        .btn:hover {
+            transform: translateY(-2px);
         }
 
-        .card {
-            background: white;
-            padding: 2.5rem 2rem;
-            border-radius: 10px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.04);
-            text-align: center;
-            transition: transform 0.3s, box-shadow 0.3s;
-            border-top: 4px solid var(--accent);
+        .btn-amber {
+            background: var(--amber-500);
+            color: var(--navy-950);
+            box-shadow: 0 8px 20px rgba(245, 158, 11, 0.25);
         }
 
-        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.08); }
-        .card i { font-size: 2.5rem; color: var(--accent); margin-bottom: 1.2rem; }
-        .card h3 { margin-bottom: 0.8rem; color: var(--primary); }
+        .btn-amber:hover {
+            background: var(--amber-400);
+        }
 
-        /* ===== CALCULADOR ===== */
-        .calculator-box {
-            background: white;
-            max-width: 650px;
-            margin: 0 auto;
-            padding: 2.5rem;
+        .btn-ghost-light {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            color: #fff;
+        }
+
+        .btn-ghost-light:hover {
+            background: rgba(255, 255, 255, 0.16);
+            border-color: var(--amber-400);
+        }
+
+        .btn-dark {
+            background: var(--navy-900);
+            color: #fff;
+        }
+
+        .btn-dark:hover {
+            background: var(--navy-700);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border-color: var(--slate-300);
+            color: var(--navy-900);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--navy-900);
+            background: var(--slate-100);
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            font-size: 0.85rem;
+            color: var(--slate-300);
+        }
+
+        .hero-meta span, .hero-meta a {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: var(--slate-300);
+            text-decoration: none;
+        }
+
+        .hero-meta a:hover {
+            color: var(--amber-400);
+        }
+
+        .hero-meta i {
+            color: var(--amber-400);
+        }
+
+        /* Hero Right Profile Card */
+        .profile-card {
+            background: rgba(15, 23, 42, 0.72);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 20px;
+            padding: 1.5rem;
+            box-shadow: var(--shadow-lg);
+            backdrop-filter: blur(12px);
+            position: relative;
+        }
+
+        .profile-photo-wrap {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 1.25rem;
+        }
+
+        .profile-avatar {
+            width: 92px;
+            height: 92px;
+            border-radius: 16px;
+            object-fit: cover;
+            object-position: center top;
+            border: 2.5px solid var(--amber-500);
+            flex-shrink: 0;
+            background: var(--navy-800);
+        }
+
+        .profile-id h3 {
+            font-size: 1.15rem;
+            color: #fff;
+            margin-bottom: 2px;
+        }
+
+        .profile-id p {
+            font-size: 0.83rem;
+            color: var(--amber-400);
+            font-weight: 600;
+        }
+
+        .profile-id small {
+            display: block;
+            font-size: 0.77rem;
+            color: var(--slate-400);
+            margin-top: 4px;
+        }
+
+        .featured-mini {
             border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            border: 1px solid var(--border-color);
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: #ffffff;
+            margin-bottom: 1rem;
         }
 
-        .calc-group { margin-bottom: 1.5rem; }
-        .calc-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
-        .calc-group input, .calc-group select {
-            width: 100%; padding: 0.8rem; border: 1px solid var(--border-color); border-radius: 6px; font-size: 1rem;
+        .featured-mini img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+            background: #ffffff;
+            display: block;
+            padding: 6px;
         }
 
-        .calc-result {
-            background: #f1f5f9; padding: 1.2rem; border-radius: 6px; text-align: center; font-size: 1.25rem; font-weight: bold; color: var(--primary); margin-top: 1.5rem;
+        .featured-mini-cap {
+            background: var(--navy-800);
+            padding: 0.55rem 0.85rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.76rem;
+            color: var(--slate-200);
         }
 
-        /* ===== GALERÍA ===== */
-        .gallery-grid {
+        .featured-mini-cap span {
+            color: var(--amber-400);
+            font-weight: 600;
+        }
+
+        .profile-quick-links {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+        }
+
+        .quick-pill {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 0.55rem 0.5rem;
+            border-radius: 9px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--slate-200);
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 0.2s, border-color 0.2s;
+        }
+
+        .quick-pill:hover {
+            background: rgba(245, 158, 11, 0.16);
+            border-color: var(--amber-500);
+            color: #fff;
+        }
+
+        /* ===== KPI STRIP ===== */
+        .kpi-strip {
+            background: #ffffff;
+            border-bottom: 1px solid var(--slate-200);
+            padding: 1.5rem 0;
+        }
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.25rem;
+        }
+
+        .kpi-item {
+            text-align: center;
+            padding: 0.5rem;
+            border-right: 1px solid var(--slate-200);
+        }
+
+        .kpi-item:last-child {
+            border-right: none;
+        }
+
+        .kpi-val {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--navy-900);
+            line-height: 1.1;
+        }
+
+        .kpi-val span {
+            color: var(--amber-600);
+        }
+
+        .kpi-lbl {
+            font-size: 0.8rem;
+            color: var(--slate-500);
+            margin-top: 4px;
+            font-weight: 500;
+        }
+
+        /* ===== SECTIONS ===== */
+        .section {
+            padding: 4.5rem 0;
+        }
+
+        .section-white {
+            background: #ffffff;
+            border-top: 1px solid var(--slate-200);
+            border-bottom: 1px solid var(--slate-200);
+        }
+
+        .section-dark {
+            background: linear-gradient(170deg, var(--navy-950), var(--navy-900));
+            color: #e2e8f0;
+        }
+
+        .section-head {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 2.8rem;
+        }
+
+        .section-kicker {
+            display: inline-block;
+            font-size: 0.76rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--amber-600);
+            background: rgba(245, 158, 11, 0.12);
+            padding: 0.3rem 0.75rem;
+            border-radius: 999px;
+            margin-bottom: 0.7rem;
+        }
+
+        .section-dark .section-kicker {
+            color: var(--amber-400);
+            background: rgba(245, 158, 11, 0.15);
+        }
+
+        .section-head h2 {
+            font-size: clamp(1.7rem, 3vw, 2.3rem);
+            color: var(--navy-900);
+            margin-bottom: 0.65rem;
+        }
+
+        .section-dark .section-head h2 {
+            color: #ffffff;
+        }
+
+        .section-head p {
+            color: var(--slate-600);
+            font-size: 0.98rem;
+        }
+
+        .section-dark .section-head p {
+            color: var(--slate-300);
+        }
+
+        /* ===== DOWNLOAD CENTER (CVs & PORTAFOLIO PDF) ===== */
+        .downloads-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
             gap: 1.5rem;
         }
 
-        .gallery-item {
-            position: relative; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.05); height: 250px; background: #e2e8f0;
+        .dl-card {
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-top: 4px solid var(--navy-900);
+            border-radius: var(--radius);
+            padding: 1.6rem;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
         }
 
-        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
-        .gallery-item:hover img { transform: scale(1.05); }
-
-        .gallery-overlay {
-            position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(15, 23, 42, 0.9)); color: white; padding: 1.5rem 1rem 1rem;
+        .dl-card.featured {
+            border-top-color: var(--amber-500);
         }
 
-        /* ===== FAQ ===== */
-        .faq-container { max-width: 750px; margin: 0 auto; }
-        .faq-item {
-            background: white; margin-bottom: 1rem; border-radius: 8px; border: 1px solid var(--border-color); overflow: hidden; box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        .dl-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
         }
-        .faq-question { padding: 1.2rem 1.5rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; color: var(--primary); }
-        .faq-answer { padding: 0 1.5rem 1.2rem; color: var(--text-main); font-size: 0.95rem; display: none; }
-        .faq-item.active .faq-answer { display: block; }
+
+        .dl-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .dl-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: var(--slate-100);
+            color: #dc2626;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+        }
+
+        .dl-card.featured .dl-icon {
+            background: rgba(245, 158, 11, 0.14);
+            color: var(--amber-600);
+        }
+
+        .dl-badge {
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 0.25rem 0.65rem;
+            border-radius: 999px;
+            background: var(--slate-100);
+            color: var(--slate-600);
+        }
+
+        .dl-card h3 {
+            font-size: 1.15rem;
+            color: var(--navy-900);
+            margin-bottom: 0.45rem;
+        }
+
+        .dl-card p {
+            font-size: 0.88rem;
+            color: var(--slate-600);
+            margin-bottom: 1.35rem;
+            flex-grow: 1;
+        }
+
+        .dl-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .dl-actions .btn {
+            flex: 1;
+            padding: 0.65rem 0.8rem;
+            font-size: 0.84rem;
+        }
+
+        /* ===== PORTFOLIO GALLERY ===== */
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 2.2rem;
+        }
+
+        .filter-btn {
+            padding: 0.5rem 1.05rem;
+            border-radius: 999px;
+            border: 1px solid var(--slate-300);
+            background: #ffffff;
+            color: var(--slate-700);
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--navy-900);
+            color: var(--navy-900);
+        }
+
+        .filter-btn.active {
+            background: var(--navy-900);
+            border-color: var(--navy-900);
+            color: var(--amber-400);
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .project-card {
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.25s, box-shadow 0.25s;
+            cursor: pointer;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .project-card.hidden {
+            display: none;
+        }
+
+        .project-thumb {
+            position: relative;
+            height: 220px;
+            background: #ffffff;
+            border-bottom: 1px solid var(--slate-200);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+            overflow: hidden;
+        }
+
+        .project-thumb img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            transition: transform 0.35s ease;
+        }
+
+        .project-card:hover .project-thumb img {
+            transform: scale(1.05);
+        }
+
+        .project-num {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: var(--navy-900);
+            color: var(--amber-400);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 0.25rem 0.55rem;
+            border-radius: 6px;
+        }
+
+        .project-zoom {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            background: rgba(15, 23, 42, 0.8);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.82rem;
+            opacity: 0.85;
+        }
+
+        .project-body {
+            padding: 1.25rem 1.35rem 1.35rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .project-tag {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            font-weight: 700;
+            color: var(--amber-600);
+            margin-bottom: 0.35rem;
+        }
+
+        .project-body h3 {
+            font-size: 1.08rem;
+            color: var(--navy-900);
+            margin-bottom: 0.45rem;
+        }
+
+        .project-body p {
+            font-size: 0.86rem;
+            color: var(--slate-600);
+            flex-grow: 1;
+            margin-bottom: 0.9rem;
+        }
+
+        .project-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 0.75rem;
+            border-top: 1px solid var(--slate-100);
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--navy-900);
+        }
+
+        .project-footer span {
+            color: var(--amber-600);
+        }
+
+        /* ===== PYTHON & AUTOMATION CARDS ===== */
+        .auto-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 1.25rem;
+        }
+
+        .auto-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            transition: border-color 0.25s, transform 0.25s, background 0.25s;
+        }
+
+        .auto-card:hover {
+            border-color: var(--amber-500);
+            background: rgba(255, 255, 255, 0.07);
+            transform: translateY(-3px);
+        }
+
+        .auto-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            background: rgba(245, 158, 11, 0.15);
+            color: var(--amber-400);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .auto-card h3 {
+            font-size: 1.05rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .auto-card p {
+            font-size: 0.86rem;
+            color: var(--slate-300);
+            margin-bottom: 1rem;
+        }
+
+        .tech-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .chip {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            padding: 0.22rem 0.55rem;
+            border-radius: 6px;
+            background: rgba(148, 163, 184, 0.14);
+            color: #e2e8f0;
+            border: 1px solid rgba(148, 163, 184, 0.22);
+        }
+
+        /* ===== STACK & COMPETENCIAS ===== */
+        .stack-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .stack-box {
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius);
+            padding: 1.6rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .stack-box h3 {
+            font-size: 1.08rem;
+            color: var(--navy-900);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .stack-box h3 i {
+            color: var(--amber-600);
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill-pill {
+            font-size: 0.81rem;
+            font-weight: 500;
+            padding: 0.35rem 0.72rem;
+            border-radius: 8px;
+            background: var(--slate-100);
+            color: var(--navy-900);
+            border: 1px solid var(--slate-200);
+        }
+
+        /* ===== TIMELINE (EXPERIENCIA & EDUCACIÓN) ===== */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1.25fr 0.85fr;
+            gap: 2.5rem;
+            align-items: start;
+        }
+
+        .col-title {
+            font-size: 1.2rem;
+            color: var(--navy-900);
+            margin-bottom: 1.25rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .col-title i {
+            color: var(--amber-600);
+        }
+
+        .timeline {
+            border-left: 2.5px solid var(--slate-200);
+            padding-left: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.6rem;
+        }
+
+        .tl-item {
+            position: relative;
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius);
+            padding: 1.4rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .tl-item::before {
+            content: "";
+            position: absolute;
+            left: -1.97rem;
+            top: 1.5rem;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--amber-500);
+            border: 3px solid #fff;
+            box-shadow: 0 0 0 2px var(--amber-500);
+        }
+
+        .tl-date {
+            display: inline-block;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.73rem;
+            font-weight: 600;
+            color: var(--amber-600);
+            background: rgba(245, 158, 11, 0.12);
+            padding: 0.2rem 0.6rem;
+            border-radius: 6px;
+            margin-bottom: 0.5rem;
+        }
+
+        .tl-item h4 {
+            font-size: 1.08rem;
+            color: var(--navy-900);
+            margin-bottom: 0.2rem;
+        }
+
+        .tl-company {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--slate-600);
+            margin-bottom: 0.7rem;
+        }
+
+        .tl-item ul {
+            padding-left: 1.1rem;
+            font-size: 0.86rem;
+            color: var(--slate-600);
+        }
+
+        .tl-item li {
+            margin-bottom: 0.35rem;
+        }
+
+        .edu-card {
+            background: var(--slate-50);
+            border: 1px solid var(--slate-200);
+            border-left: 4px solid var(--navy-900);
+            border-radius: var(--radius-sm);
+            padding: 1.2rem 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .edu-card.active {
+            border-left-color: var(--amber-500);
+        }
+
+        .edu-card h4 {
+            font-size: 1rem;
+            color: var(--navy-900);
+            margin-bottom: 0.2rem;
+        }
+
+        .edu-card p {
+            font-size: 0.85rem;
+            color: var(--slate-600);
+        }
+
+        .edu-card small {
+            display: inline-block;
+            margin-top: 0.4rem;
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: var(--amber-600);
+        }
+
+        /* ===== CALCULADORA MINI-APP ===== */
+        .calc-wrap {
+            max-width: 780px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius);
+            padding: 2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .calc-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--navy-900);
+            margin-bottom: 0.4rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.72rem 0.85rem;
+            border: 1px solid var(--slate-300);
+            border-radius: 9px;
+            font-family: inherit;
+            font-size: 0.92rem;
+            color: var(--navy-900);
+            background: #ffffff;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--amber-500);
+            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.16);
+        }
+
+        .calc-result {
+            background: var(--navy-900);
+            color: #fff;
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .calc-result strong {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.55rem;
+            color: var(--amber-400);
+        }
+
+        .calc-note {
+            font-size: 0.75rem;
+            color: var(--slate-500);
+            margin-top: 0.7rem;
+            text-align: center;
+        }
 
         /* ===== CONTACTO ===== */
-        .bg-white { background-color: #ffffff; }
-        .contact-form {
-            max-width: 650px; margin: 0 auto; background: #ffffff; padding: 2.5rem; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 10px rgba(0,0,0,0.02);
-        }
-        .form-group { margin-bottom: 1.2rem; }
-        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
-        .form-group input, .form-group textarea {
-            width: 100%; padding: 0.8rem; border: 1px solid var(--border-color); border-radius: 6px;
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 2rem;
+            align-items: start;
         }
 
-        /* ===== WHATSAPP Y PERFIL ===== */
-        .whatsapp-float {
-            position: fixed; bottom: 25px; right: 25px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; box-shadow: 0 4px 10px rgba(0,0,0,0.2); z-index: 100; transition: transform 0.3s; text-decoration: none;
-        }
-        .whatsapp-float:hover { transform: scale(1.1); }
-        
-        .profile-pic {
-            width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent); margin-bottom: 0.8rem; box-shadow: 0 4px 10px rgba(0,0,0,0.1); display: block; margin-left: auto; margin-right: auto;
+        .contact-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 0.9rem;
         }
 
-        .footer { background: var(--primary); color: #94a3b8; text-align: center; padding: 2rem 0; }
+        .c-link {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-radius: 12px;
+            padding: 1rem 1.15rem;
+            text-decoration: none;
+            color: var(--navy-900);
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.2s, border-color 0.2s;
+            cursor: pointer;
+            width: 100%;
+            text-align: left;
+        }
 
-        /* ===== ADAPTACIÓN PARA CELULARES (DISEÑO RESPONSIVO) ===== */
+        .c-link:hover {
+            transform: translateX(4px);
+            border-color: var(--amber-500);
+        }
+
+        .c-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            background: var(--slate-100);
+            color: var(--navy-900);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .c-icon.wa { background: rgba(37, 211, 102, 0.14); color: #16a34a; }
+        .c-icon.li { background: rgba(10, 102, 194, 0.12); color: #0a66c2; }
+        .c-icon.mail { background: rgba(245, 158, 11, 0.15); color: var(--amber-600); }
+
+        .c-info strong {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--navy-900);
+        }
+
+        .c-info span {
+            font-size: 0.84rem;
+            color: var(--slate-600);
+        }
+
+        .contact-box {
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius);
+            padding: 1.8rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .contact-box h3 {
+            font-size: 1.15rem;
+            color: var(--navy-900);
+            margin-bottom: 0.3rem;
+        }
+
+        .contact-box p {
+            font-size: 0.86rem;
+            color: var(--slate-500);
+            margin-bottom: 1.2rem;
+        }
+
+        .contact-box .form-group {
+            margin-bottom: 0.9rem;
+        }
+
+        /* ===== MODAL LIGHTBOX ===== */
+        .modal {
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            background: rgba(9, 16, 29, 0.88);
+            backdrop-filter: blur(8px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .modal.open {
+            display: flex;
+        }
+
+        .modal-panel {
+            background: #ffffff;
+            width: 100%;
+            max-width: 960px;
+            max-height: 92vh;
+            border-radius: 18px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1.35fr 0.95fr;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            z-index: 5;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            border: none;
+            background: var(--navy-900);
+            color: #fff;
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+
+        .modal-visual {
+            background: var(--slate-100);
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            justify-content: center;
+            align-items: center;
+            overflow: auto;
+        }
+
+        .modal-main-img {
+            max-width: 100%;
+            max-height: 410px;
+            object-fit: contain;
+            background: #fff;
+            border-radius: 10px;
+            border: 1px solid var(--slate-200);
+            padding: 8px;
+        }
+
+        .modal-thumbs {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .modal-thumbs img {
+            width: 68px;
+            height: 52px;
+            object-fit: contain;
+            background: #fff;
+            border-radius: 7px;
+            border: 2px solid var(--slate-200);
+            padding: 3px;
+            cursor: pointer;
+        }
+
+        .modal-thumbs img.active {
+            border-color: var(--amber-500);
+        }
+
+        .modal-info {
+            padding: 1.85rem;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .modal-info h3 {
+            font-size: 1.35rem;
+            color: var(--navy-900);
+            margin-bottom: 0.65rem;
+        }
+
+        .modal-info p {
+            font-size: 0.9rem;
+            color: var(--slate-600);
+            margin-bottom: 1.1rem;
+        }
+
+        .modal-specs {
+            background: var(--slate-50);
+            border: 1px solid var(--slate-200);
+            border-radius: 10px;
+            padding: 0.95rem 1.05rem;
+            margin-bottom: 1.25rem;
+            font-size: 0.84rem;
+        }
+
+        .modal-specs div {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 0.3rem 0;
+            border-bottom: 1px dashed var(--slate-200);
+        }
+
+        .modal-specs div:last-child {
+            border-bottom: none;
+        }
+
+        .modal-specs strong {
+            color: var(--navy-900);
+        }
+
+        /* ===== WHATSAPP FLOAT & FOOTER ===== */
+        .wa-float {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            z-index: 900;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: #25d366;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.85rem;
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+            text-decoration: none;
+            transition: transform 0.2s;
+        }
+
+        .wa-float:hover {
+            transform: scale(1.08);
+        }
+
+        footer {
+            background: var(--navy-950);
+            color: var(--slate-400);
+            padding: 2.2rem 0;
+            text-align: center;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        footer a {
+            color: var(--amber-400);
+            text-decoration: none;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 960px) {
+            .hero-grid,
+            .two-col,
+            .contact-grid,
+            .modal-panel {
+                grid-template-columns: 1fr;
+            }
+            .downloads-grid,
+            .stack-grid {
+                grid-template-columns: 1fr;
+            }
+            .kpi-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .kpi-item {
+                border-right: none;
+                border-bottom: 1px solid var(--slate-200);
+            }
+            .kpi-item:nth-child(n+3) {
+                border-bottom: none;
+            }
+            .calc-grid {
+                grid-template-columns: 1fr;
+            }
+            .modal-main-img {
+                max-height: 280px;
+            }
+        }
+
         @media (max-width: 768px) {
-            .nav-container { flex-direction: column; gap: 15px; }
-            .nav-links { flex-wrap: wrap; justify-content: center; gap: 12px; font-size: 0.85rem; }
-            .hero-content h2 { font-size: 1.8rem; }
-            .hero-content p { font-size: 1rem; }
-            .hero { padding: 4rem 1rem; }
-            .section { padding: 3rem 0; }
-            .profile-pic { width: 100px; height: 100px; }
-            .whatsapp-float { width: 50px; height: 50px; font-size: 1.8rem; bottom: 15px; right: 15px; }
+            .menu-toggle {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: var(--navy-950);
+                flex-direction: column;
+                padding: 1.25rem;
+                gap: 14px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            }
+            .nav-links.open {
+                display: flex;
+            }
+            .hero {
+                padding: 3rem 0 2.75rem;
+            }
+            .section {
+                padding: 3.3rem 0;
+            }
+            .dl-actions {
+                flex-direction: column;
+            }
         }
     </style>
 </head>
@@ -257,234 +1435,747 @@
 
     <!-- Navbar -->
     <header class="navbar">
-        <div class="container nav-container">
-            <a href="#inicio" class="logo-container">
-                <img src="img/LOGO.png" alt="Aburto & Asoc." class="logo-img">
-                <div class="logo-text-wrap">
-                    <span class="brand-name">Aburto & Asoc.</span>
-                    <span class="brand-sub">Ingeniería y Construcción</span>
+        <div class="container nav-inner">
+            <a href="#inicio" class="brand">
+                <img src="img/LOGO.png" alt="Diego Aburto">
+                <div class="brand-text">
+                    <span class="brand-name">Diego Aburto</span>
+                    <span class="brand-sub">Construcción · CAD · Python</span>
                 </div>
             </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
             <nav>
-                <ul class="nav-links">
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#servicios">Servicios</a></li>
-                    <li><a href="#calculadora">Calculadora</a></li>
-                    <li><a href="#planos">Planos y Obras</a></li>
-                    <li><a href="#faq">FAQ</a></li>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#descargas">CVs y PDF</a></li>
+                    <li><a href="#portafolio">Portafolio 3D</a></li>
+                    <li><a href="#automatizacion">Python &amp; CAD</a></li>
+                    <li><a href="#trayectoria">Trayectoria</a></li>
                     <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#descargas" class="nav-cta"><i class="fa-solid fa-file-arrow-down"></i> Descargar CV</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <!-- Hero -->
-    <section id="inicio" class="hero fade-in">
-        <div class="hero-content">
-            <h2>Excelencia en Ingeniería y Construcción</h2>
-            <p>Especialistas en cálculo estructural, edificación residencial, remodelaciones industriales y supervisión técnica de obras.</p>
-            <a href="#contacto" class="btn-primary">Solicitar Cotización</a>
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    Disponible · Presencial / Híbrido / Remoto
+                </div>
+                <p class="hero-eyebrow mono">Perfil Profesional &amp; Portafolio Técnico</p>
+                <h1>Diego Francisco <span>Aburto Cuevas</span></h1>
+                <p class="hero-role">Técnico en Construcción · Ingeniería en Construcción (UNAB) · Proyectista CAD/BIM &amp; Python</p>
+                <p class="hero-desc">
+                    Combino experiencia en <strong>oficina técnica, supervisión en terreno y cubicaciones</strong> con modelado sólido 3D (AutoCAD, Fusion 360, Revit) y <strong>automatización en Python</strong> para acelerar planos, cómputos métricos y reportes ejecutivos.
+                </p>
+                <div class="hero-actions">
+                    <a href="#descargas" class="btn btn-amber">
+                        <i class="fa-solid fa-download"></i> Descargar CVs y Portafolio
+                    </a>
+                    <a href="#portafolio" class="btn btn-ghost-light">
+                        <i class="fa-solid fa-cube"></i> Ver 7 Proyectos CAD / 3D
+                    </a>
+                    <a href="https://www.linkedin.com/in/diego-aburto-cuevas" target="_blank" rel="noopener" class="btn btn-ghost-light">
+                        <i class="fa-brands fa-linkedin"></i> LinkedIn
+                    </a>
+                </div>
+                <div class="hero-meta">
+                    <span><i class="fa-solid fa-location-dot"></i> Cerrillos, Santiago, Chile</span>
+                    <a href="mailto:aburtodiego29@gmail.com"><i class="fa-solid fa-envelope"></i> aburtodiego29@gmail.com</a>
+                    <a href="https://wa.me/56944089571" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +56 9 4408 9571</a>
+                </div>
+            </div>
+
+            <aside class="profile-card">
+                <div class="profile-photo-wrap">
+                    <img src="img/fotofondo.png" alt="Diego Francisco Aburto Cuevas" class="profile-avatar">
+                    <div class="profile-id">
+                        <h3>Diego Aburto C.</h3>
+                        <p>Proyectista CAD / Oficina Técnica</p>
+                        <small>Titulado CFT AIEP (2023) · UNAB en curso</small>
+                    </div>
+                </div>
+                <div class="featured-mini">
+                    <img src="img/portfolio/amortiguador-iso.png" alt="Ensamblaje paramétrico 3D Amortiguador en Fusion 360">
+                    <div class="featured-mini-cap">
+                        <strong>Ensamblaje 3D — Amortiguador</strong>
+                        <span>Fusion 360</span>
+                    </div>
+                </div>
+                <div class="profile-quick-links">
+                    <a href="docs/CV-Diego-Aburto-Construccion.pdf" download class="quick-pill"><i class="fa-solid fa-file-pdf"></i> CV Obra</a>
+                    <a href="docs/CV-Diego-Aburto-Python-CAD.pdf" download class="quick-pill"><i class="fa-solid fa-code"></i> CV Tech</a>
+                    <a href="docs/Portafolio-Tecnico-Diego-Aburto.pdf" download class="quick-pill"><i class="fa-solid fa-layer-group"></i> Portafolio</a>
+                </div>
+            </aside>
         </div>
     </section>
 
-    <!-- Servicios -->
-    <section id="servicios" class="container section">
-        <h2 class="section-title">Mis Servicios Profesionales</h2>
-        <div class="grid-services">
-            <div class="card fade-in">
-                <i class="fa-solid fa-compass-drafting"></i>
-                <h3>Dibujo Técnico y Planos As-Built</h3>
-                <p>Modelado y desarrollo de planos en AutoCAD 2D/3D y Revit. Especialista en esquemas unilineales, cuadros de carga, corrientes débiles y especificaciones técnicas (EETT).</p>
+    <!-- KPI Strip -->
+    <div class="kpi-strip">
+        <div class="container kpi-grid">
+            <div class="kpi-item">
+                <div class="kpi-val">7<span>+</span></div>
+                <div class="kpi-lbl">Proyectos CAD 2D/3D y Ensambles</div>
             </div>
-            <div class="card fade-in">
-                <i class="fa-solid fa-calculator"></i>
-                <h3>Cubicaciones y Presupuestos</h3>
-                <p>Elaboración de propuestas técnicas, cálculos detallados, valorización de costos y cubicación exacta de materiales para optimizar los recursos de su proyecto.</p>
+            <div class="kpi-item">
+                <div class="kpi-val">5</div>
+                <div class="kpi-lbl">Sistemas Python, ETL y Reportes</div>
             </div>
-            <div class="card fade-in">
-                <i class="fa-solid fa-helmet-safety"></i>
-                <h3>Supervisión en Terreno</h3>
-                <p>Control de avances semanales, coordinación de contratistas, informes de estado y aseguramiento estricto de especificaciones técnicas y normativas de seguridad.</p>
+            <div class="kpi-item">
+                <div class="kpi-val">2023</div>
+                <div class="kpi-lbl">Titulado Técnico en Construcción (AIEP)</div>
             </div>
-        </div>
-    </section>
-
-    <!-- Calculador -->
-    <section id="calculadora" class="section bg-white">
-        <div class="container">
-            <h2 class="section-title">Estimador Rápido de Costos</h2>
-            <div class="calculator-box fade-in">
-                <div class="calc-group">
-                    <label for="metraje">Superficie estimada (Metros Cuadrados - m²):</label>
-                    <input type="number" id="metraje" placeholder="Ej. 100" min="1" value="80">
-                </div>
-                <div class="calc-group">
-                    <label for="tipoObra">Tipo de Proyecto:</label>
-                    <select id="tipoObra">
-                        <option value="450000">Edificación Habitacional Estándar</option>
-                        <option value="600000">Edificación Habitacional Terminaciones Premium</option>
-                        <option value="350000">Remodelación / Ampliación</option>
-                        <option value="500000">Galpón / Estructura Metálica</option>
-                    </select>
-                </div>
-                <div class="calc-group">
-                    <label for="moneda">Moneda de Visualización:</label>
-                    <select id="moneda" onchange="calcularPresupuesto()">
-                        <option value="CLP">Pesos Chilenos (CLP)</option>
-                        <option value="UF">Unidad de Fomento (UF)</option>
-                    </select>
-                </div>
-                <button type="button" class="btn-primary" style="width: 100%;" onclick="calcularPresupuesto()">Calcular Estimación</button>
-                <div class="calc-result" id="resultadoCalc">
-                    Presupuesto Estimado: $--
-                </div>
+            <div class="kpi-item">
+                <div class="kpi-val">UNAB</div>
+                <div class="kpi-lbl">Ingeniería en Construcción (En curso)</div>
             </div>
         </div>
-    </section>
-
-    <!-- Galería -->
-    <section id="planos" class="container section">
-        <h2 class="section-title">Planos Técnicos y Obras Ejecutadas</h2>
-        <div class="gallery-grid">
-            <div class="gallery-item">
-                <img src="img/plano1.png" alt="Plano Estructural" onerror="this.src='https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=600&q=80'">
-                <div class="gallery-overlay">
-                    <h3>Cálculo y Diseño Estructural</h3>
-                    <p>Plano técnico y cubicación</p>
-                </div>
-            </div>
-            <div class="gallery-item">
-                <img src="img/plano2.png" alt="Plano Arquitectónico" onerror="this.src='https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80'">
-                <div class="gallery-overlay">
-                    <h3>Plano Arquitectónico</h3>
-                    <p>Distribución y plantas</p>
-                </div>
-            </div>
-            <div class="gallery-item">
-                <img src="img/obra1.jpg" alt="Edificación en Terreno" onerror="this.src='https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=600&q=80'">
-                <div class="gallery-overlay">
-                    <h3>Ejecución en Terreno</h3>
-                    <p>Supervisión de obra gruesa</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ -->
-    <section id="faq" class="section bg-white">
-        <div class="container">
-            <h2 class="section-title">Preguntas Frecuentes (FAQ)</h2>
-            <div class="faq-container">
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>¿Cuáles son los plazos estimados de entrega para una edificación?</span>
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Los plazos varían según los metros cuadrados y la complejidad de la obra gruesa. Un proyecto habitacional estándar suele tomar entre 4 a 8 meses desde la aprobación de los permisos y cubicaciones iniciales.
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>¿Asesoran en la obtención de permisos de edificación municipal?</span>
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Sí, contamos con profesionales colegiados que realizan el levantamiento técnico, cálculo estructural y la gestión completa de documentación ante las Direcciones de Obras Municipales (DOM).
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>¿Qué tipo de garantías ofrecen en las construcciones y remodelaciones?</span>
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        Ofrecemos garantía formal ante cualquier eventualidad estructural bajo normativa vigente, además de un estricto control de calidad e inspección técnica en cada etapa de la ejecución.
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contacto -->
-    <section id="contacto" class="section">
-        <div class="container">
-            <h2 class="section-title">Hablemos de su Proyecto</h2>
-            <form id="contactForm" class="contact-form">
-                <div class="form-group">
-                    <label for="nombre">Nombre Completo</label>
-                    <input type="text" id="nombre" placeholder="Ingrese su nombre" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Correo Electrónico</label>
-                    <input type="email" id="email" placeholder="correo@ejemplo.com" required>
-                </div>
-                <div class="form-group">
-                    <label for="mensaje">Detalles del Proyecto / Metraje / Requerimientos</label>
-                    <textarea id="mensaje" rows="4" placeholder="Describa los detalles de la obra..." required></textarea>
-                </div>
-                <button type="submit" class="btn-primary" style="width: 100%;">Enviar Mensaje</button>
-            </form>
-            <div id="formResponse" style="margin-top: 15px; text-align: center; font-weight: bold; color: #047857;"></div>
-        </div>
-    </section>
-
-    <!-- Foto y Perfil -->
-    <div style="padding: 2.5rem 0; text-align: center;">
-        <img src="img/fotofondo.png" alt="Diego Aburto" class="profile-pic">
-        <h3 style="color: var(--primary); font-size: 1.3rem; margin-bottom: 0.2rem;">Diego Aburto Cuevas</h3>
-        <p style="color: var(--accent); font-weight: 600; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.5px; margin: 0;">Técnico en Construcción</p>
     </div>
 
-    <!-- WhatsApp -->
-    <a href="https://wa.me/56944089571" target="_blank" class="whatsapp-float" title="Cotiza tu proyecto por WhatsApp">
+    <!-- Descargas (CVs & Portafolio PDF) -->
+    <section id="descargas" class="section section-white">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-kicker">Centro de Descargas</span>
+                <h2>Descarga mis CVs y Portafolio en PDF</h2>
+                <p>Elige la versión de currículum según el perfil que buscas, o revisa la lámina completa de proyectos CAD y modelado 3D.</p>
+            </div>
+            <div class="downloads-grid">
+                <article class="dl-card featured">
+                    <div class="dl-top">
+                        <div class="dl-icon"><i class="fa-solid fa-helmet-safety"></i></div>
+                        <span class="dl-badge">PDF · 1 Pág.</span>
+                    </div>
+                    <h3>CV — Construcción &amp; Oficina Técnica</h3>
+                    <p>Enfocado en supervisión en terreno, cubicaciones, planos As-Built, EETT, AutoCAD/Revit y experiencia en Construtecnic (Banco Estado) y Romericio SpA.</p>
+                    <div class="dl-actions">
+                        <a href="docs/CV-Diego-Aburto-Construccion.pdf" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-regular fa-eye"></i> Ver</a>
+                        <a href="docs/CV-Diego-Aburto-Construccion.pdf" download class="btn btn-dark"><i class="fa-solid fa-download"></i> Descargar</a>
+                    </div>
+                </article>
+
+                <article class="dl-card featured">
+                    <div class="dl-top">
+                        <div class="dl-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <span class="dl-badge">PDF · 1 Pág.</span>
+                    </div>
+                    <h3>CV — Python, CAD &amp; Automatización</h3>
+                    <p>Perfil híbrido con foco en scripts Python (<code>ezdxf</code>, <code>pyautocad</code>, <code>Pandas</code>), reportes automáticos en PDF (<code>ReportLab</code>), bots SQLite y herramientas web.</p>
+                    <div class="dl-actions">
+                        <a href="docs/CV-Diego-Aburto-Python-CAD.pdf" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-regular fa-eye"></i> Ver</a>
+                        <a href="docs/CV-Diego-Aburto-Python-CAD.pdf" download class="btn btn-dark"><i class="fa-solid fa-download"></i> Descargar</a>
+                    </div>
+                </article>
+
+                <article class="dl-card">
+                    <div class="dl-top">
+                        <div class="dl-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <span class="dl-badge">PDF · 10 Págs. · 4.7 MB</span>
+                    </div>
+                    <h3>Portafolio Técnico 3D &amp; CAD</h3>
+                    <p>Catálogo completo con 7 proyectos en AutoCAD y Autodesk Fusion 360: vistas ortogonales, planos acotados, despieces y ensamblaje paramétrico.</p>
+                    <div class="dl-actions">
+                        <a href="docs/Portafolio-Tecnico-Diego-Aburto.pdf" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-regular fa-eye"></i> Ver</a>
+                        <a href="docs/Portafolio-Tecnico-Diego-Aburto.pdf" download class="btn btn-amber"><i class="fa-solid fa-download"></i> Descargar</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portafolio CAD / 3D Interactivo -->
+    <section id="portafolio" class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-kicker">Portafolio Técnico Real</span>
+                <h2>Modelado 3D y Planimetría CAD (7 Proyectos)</h2>
+                <p>Toca cualquier proyecto para abrir su ficha técnica con vistas ampliadas, planos acotados y detalles constructivos.</p>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Todos (7)</button>
+                <button class="filter-btn" data-filter="fusion">Fusion 360</button>
+                <button class="filter-btn" data-filter="autocad">AutoCAD 3D</button>
+                <button class="filter-btn" data-filter="planimetria">Planimetría</button>
+                <button class="filter-btn" data-filter="curva">Geometría Curva</button>
+            </div>
+
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Se renderiza dinámicamente desde JS para mantener fichas + modal sincronizados -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos de Software, Python & Automatización -->
+    <section id="automatizacion" class="section section-dark">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-kicker">Ingeniería + Software</span>
+                <h2>Automatización con Python &amp; Herramientas CAD</h2>
+                <p>Sistemas desarrollados para eliminar tareas repetitivas en oficina técnica, extraer cubicaciones y generar documentación sin errores.</p>
+            </div>
+            <div class="auto-grid">
+                <div class="auto-card">
+                    <div class="auto-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3>Sistema ETL de Extracción CAD y Reporting</h3>
+                    <p>Scripts (<code>leer_plano.py</code>, <code>materiales_de_construccion.py</code>) para extraer cotas, áreas y metrados desde archivos <code>.dwg</code>/<code>.dxf</code> y generar cuadros de cubicación en Excel y dashboards en Streamlit.</p>
+                    <div class="tech-chips">
+                        <span class="chip">Python</span><span class="chip">pyautocad</span><span class="chip">ezdxf</span><span class="chip">Pandas</span><span class="chip">Streamlit</span>
+                    </div>
+                </div>
+                <div class="auto-card">
+                    <div class="auto-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <h3>Motor de Generación de Reportes PDF</h3>
+                    <p>Generador programático (<code>portafolio.py</code>) para compilar informes técnicos, portafolios ejecutivos y presupuestos vectoriales con tablas dinámicas y paginación automática.</p>
+                    <div class="tech-chips">
+                        <span class="chip">Python</span><span class="chip">ReportLab</span><span class="chip">Vector PDF</span>
+                    </div>
+                </div>
+                <div class="auto-card">
+                    <div class="auto-icon"><i class="fa-solid fa-robot"></i></div>
+                    <h3>Bot Asíncrono de Monitoreo y BD</h3>
+                    <p>Extracción web automatizada con filtrado de duplicados, tareas programadas y motor de consultas en tiempo real desde Telegram.</p>
+                    <div class="tech-chips">
+                        <span class="chip">Asyncio</span><span class="chip">HTTPX</span><span class="chip">SQLite</span><span class="chip">APScheduler</span><span class="chip">Telethon</span>
+                    </div>
+                </div>
+                <div class="auto-card">
+                    <div class="auto-icon"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Plataforma Web Comercial y Calculadora</h3>
+                    <p>Portal web interactivo de ingeniería con estimador dinámico de proyectos y metraje (CLP / UF), catálogo de obras y captación de contactos.</p>
+                    <div class="tech-chips">
+                        <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript ES6+</span>
+                    </div>
+                </div>
+                <div class="auto-card">
+                    <div class="auto-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <h3>Geometría Paramétrica 3D en AutoCAD</h3>
+                    <p>Generadores matemáticos (<code>cercha_tubos_3d.py</code>, <code>estructura_organica.py</code>) que compilan scripts <code>.scr</code> nativos para modelar estructuras tubulares y mallas sin errores de interfaz.</p>
+                    <div class="tech-chips">
+                        <span class="chip">Python</span><span class="chip">Scripts .SCR</span><span class="chip">AutoCAD 3D</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stack Técnico -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-kicker">Competencias &amp; Herramientas</span>
+                <h2>Stack Técnico Completo</h2>
+                <p>Dominio equilibrado entre software de ingeniería/construcción, gestión en terreno y automatización de procesos.</p>
+            </div>
+            <div class="stack-grid">
+                <div class="stack-box">
+                    <h3><i class="fa-solid fa-compass-drafting"></i> CAD, BIM &amp; Planimetría</h3>
+                    <div class="skill-list">
+                        <span class="skill-pill">AutoCAD 2D / 3D</span>
+                        <span class="skill-pill">Autodesk Fusion 360</span>
+                        <span class="skill-pill">Revit (Nociones BIM)</span>
+                        <span class="skill-pill">Autodesk Inventor</span>
+                        <span class="skill-pill">Planos As-Built</span>
+                        <span class="skill-pill">Planimetría Eléctrica SEC</span>
+                        <span class="skill-pill">Esquemas Unilineales</span>
+                        <span class="skill-pill">Despieces y Cotas</span>
+                    </div>
+                </div>
+                <div class="stack-box">
+                    <h3><i class="fa-solid fa-clipboard-check"></i> Oficina Técnica &amp; Terreno</h3>
+                    <div class="skill-list">
+                        <span class="skill-pill">Cubicación y Cómputos</span>
+                        <span class="skill-pill">Presupuestos y Costos</span>
+                        <span class="skill-pill">Especificaciones (EETT)</span>
+                        <span class="skill-pill">Supervisión en Terreno</span>
+                        <span class="skill-pill">Gestión de Contratistas</span>
+                        <span class="skill-pill">Control Documental</span>
+                        <span class="skill-pill">Estados de Pago</span>
+                        <span class="skill-pill">Excel Medio-Avanzado</span>
+                    </div>
+                </div>
+                <div class="stack-box">
+                    <h3><i class="fa-solid fa-terminal"></i> Python &amp; Automatización</h3>
+                    <div class="skill-list">
+                        <span class="skill-pill">Python 3.x / Pandas</span>
+                        <span class="skill-pill">NumPy / OpenPyXL</span>
+                        <span class="skill-pill">pyautocad / ezdxf</span>
+                        <span class="skill-pill">API COM (win32com)</span>
+                        <span class="skill-pill">ReportLab (PDFs)</span>
+                        <span class="skill-pill">SQLite / Asyncio</span>
+                        <span class="skill-pill">Streamlit / Git</span>
+                        <span class="skill-pill">HTML5 / CSS3 / JS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trayectoria y Educación -->
+    <section id="trayectoria" class="section section-white">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-kicker">Currículum en Línea</span>
+                <h2>Experiencia Laboral y Formación</h2>
+                <p>Resumen directo de mi trayectoria reciente en terreno, oficina técnica y formación académica.</p>
+            </div>
+            <div class="two-col">
+                <div>
+                    <h3 class="col-title"><i class="fa-solid fa-briefcase"></i> Experiencia Laboral</h3>
+                    <div class="timeline">
+                        <article class="tl-item">
+                            <span class="tl-date">04/03/2026 – 30/06/2026</span>
+                            <h4>Supervisor de Terreno y Proyectista</h4>
+                            <p class="tl-company">CONSTRUTECNIC · Proyecto Renovación Cubierta Pizarreño — Bodega Paine (Banco Estado)</p>
+                            <ul>
+                                <li>Supervisión técnica en terreno para la renovación de techumbres industriales.</li>
+                                <li>Coordinación de contratistas asegurando apego a EETT y seguridad ocupacional.</li>
+                                <li>Cálculos técnicos, cubicación de materiales y control de avances semanales.</li>
+                                <li>Correspondencia técnica, actas de obra e informes de estado para inspección técnica.</li>
+                                <li>Modelación digital y rutinas Python/Excel para acelerar cómputos y reportería.</li>
+                            </ul>
+                        </article>
+                        <article class="tl-item">
+                            <span class="tl-date">10/2025 – 12/2025</span>
+                            <h4>Dibujante Proyectista (Oficina Técnica)</h4>
+                            <p class="tl-company">Romericio SpA Ingeniería y Montaje Eléctricos · Santiago</p>
+                            <ul>
+                                <li>Planos eléctricos y As-Built: esquemas unilineales, cuadros de cargas y tableros (T.D.A., T.T.A., T.D.A. y F., Emergencia) bajo normativa SEC.</li>
+                                <li>Levantamiento en terreno y detalles para corrientes débiles (PAU).</li>
+                                <li>Documentación de banco de condensadores y canalizaciones.</li>
+                                <li>Cubicación de materiales eléctricos y sistematización presupuestaria en Excel.</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="col-title"><i class="fa-solid fa-graduation-cap"></i> Educación &amp; Idiomas</h3>
+                    <div class="edu-card active">
+                        <h4>Ingeniería en Construcción</h4>
+                        <p>Universidad Andrés Bello (UNAB), Santiago — Régimen Vespertino</p>
+                        <small><i class="fa-solid fa-circle-dot"></i> En curso</small>
+                    </div>
+                    <div class="edu-card">
+                        <h4>Técnico de Nivel Superior en Construcción</h4>
+                        <p>Centro de Formación Técnica AIEP, Sede Osorno</p>
+                        <small><i class="fa-solid fa-check-circle"></i> Titulado (2021 – 2023)</small>
+                    </div>
+
+                    <div class="edu-card" style="margin-top: 1.5rem; border-left-color: #10b981;">
+                        <h4>Idiomas</h4>
+                        <p><strong>Español:</strong> Nativo</p>
+                        <p><strong>Inglés:</strong> Intermedio (Técnico / Lectura de manuales y documentación)</p>
+                    </div>
+
+                    <a href="docs/CV-Diego-Aburto-Construccion.pdf" download class="btn btn-amber" style="width: 100%; margin-top: 0.75rem;">
+                        <i class="fa-solid fa-file-arrow-down"></i> Descargar CV Completo (PDF)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Herramienta Interactiva (Calculadora UF/CLP conservada) -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-kicker">Mini App Interactiva</span>
+                <h2>Estimador Rápido de Costos de Obra (CLP / UF)</h2>
+                <p>Ejemplo práctico de herramienta web en JavaScript para estimación preliminar por superficie y tipo de proyecto.</p>
+            </div>
+            <div class="calc-wrap">
+                <div class="calc-grid">
+                    <div class="form-group">
+                        <label for="metraje">Superficie estimada (m²)</label>
+                        <input type="number" id="metraje" min="1" value="80" placeholder="Ej. 100">
+                    </div>
+                    <div class="form-group">
+                        <label for="tipoObra">Tipo de Proyecto</label>
+                        <select id="tipoObra">
+                            <option value="450000">Habitacional Estándar</option>
+                            <option value="600000">Habitacional Premium</option>
+                            <option value="350000">Remodelación / Ampliación</option>
+                            <option value="500000">Galpón / Estructura Metálica</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="moneda">Moneda</label>
+                        <select id="moneda">
+                            <option value="CLP">Pesos Chilenos (CLP)</option>
+                            <option value="UF">Unidad de Fomento (UF)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="calc-result">
+                    <span>Presupuesto Referencial Estimado</span>
+                    <strong id="resultadoCalc">$36.000.000 CLP</strong>
+                </div>
+                <p class="calc-note">*Valor referencial estimado con UF de referencia ($41.162,73 CLP). No reemplaza una cubicación ni presupuesto formal.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Real -->
+    <section id="contacto" class="section section-white">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-kicker">Contacto Directo</span>
+                <h2>¿Conversamos sobre una oportunidad o proyecto?</h2>
+                <p>Todos los canales de abajo funcionan en tiempo real — sin formularios que se pierden.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-cards">
+                    <a href="https://wa.me/56944089571?text=Hola%20Diego%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20contigo." target="_blank" rel="noopener" class="c-link">
+                        <div class="c-icon wa"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div class="c-info">
+                            <strong>WhatsApp Directo</strong>
+                            <span>+56 9 4408 9571</span>
+                        </div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/diego-aburto-cuevas" target="_blank" rel="noopener" class="c-link">
+                        <div class="c-icon li"><i class="fa-brands fa-linkedin-in"></i></div>
+                        <div class="c-info">
+                            <strong>LinkedIn</strong>
+                            <span>linkedin.com/in/diego-aburto-cuevas</span>
+                        </div>
+                    </a>
+                    <a href="mailto:aburtodiego29@gmail.com?subject=Oportunidad%20laboral%20-%20Diego%20Aburto" class="c-link">
+                        <div class="c-icon mail"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="c-info">
+                            <strong>Correo Electrónico</strong>
+                            <span>aburtodiego29@gmail.com</span>
+                        </div>
+                    </a>
+                    <button type="button" class="c-link" id="copyEmailBtn">
+                        <div class="c-icon"><i class="fa-regular fa-copy"></i></div>
+                        <div class="c-info">
+                            <strong id="copyEmailLabel">Copiar correo al portapapeles</strong>
+                            <span>aburtodiego29@gmail.com</span>
+                        </div>
+                    </button>
+                </div>
+
+                <div class="contact-box">
+                    <h3>Envíame un mensaje rápido</h3>
+                    <p>Se abre directo en tu WhatsApp con el mensaje listo para enviar.</p>
+                    <form id="waQuickForm">
+                        <div class="form-group">
+                            <label for="senderName">Tu nombre / empresa</label>
+                            <input type="text" id="senderName" placeholder="Ej. María González — Constructora" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="senderMsg">Mensaje</label>
+                            <textarea id="senderMsg" rows="4" placeholder="Cuéntame sobre el cargo, proyecto o entrevista..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-amber" style="width: 100%;">
+                            <i class="fa-brands fa-whatsapp"></i> Enviar por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-panel">
+            <button class="modal-close" id="modalClose" aria-label="Cerrar">&times;</button>
+            <div class="modal-visual">
+                <img src="" alt="" id="modalMainImg" class="modal-main-img">
+                <div class="modal-thumbs" id="modalThumbs"></div>
+            </div>
+            <div class="modal-info">
+                <div>
+                    <span class="section-kicker" id="modalTag">CAD 3D</span>
+                    <h3 id="modalTitle">Proyecto</h3>
+                    <p id="modalDesc"></p>
+                    <div class="modal-specs" id="modalSpecs"></div>
+                </div>
+                <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                    <a href="docs/Portafolio-Tecnico-Diego-Aburto.pdf" download class="btn btn-amber" style="flex: 1;">
+                        <i class="fa-solid fa-file-pdf"></i> Bajar Portafolio PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating -->
+    <a href="https://wa.me/56944089571" target="_blank" rel="noopener" class="wa-float" title="Contactar por WhatsApp" aria-label="Contactar por WhatsApp">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <p>&copy; 2026 - Aburto & Asoc. Ingeniería y Construcción.</p>
-        <p style="margin-top: 5px; color: #cbd5e1; font-weight: 500;">
-            <i class="fa-solid fa-globe" style="margin-right: 5px;"></i> www.aburtoyasoc.cl
-        </p>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Diego Francisco Aburto Cuevas · Cerrillos, Santiago, Chile</p>
+            <p style="margin-top: 6px;">
+                <a href="mailto:aburtodiego29@gmail.com">aburtodiego29@gmail.com</a> ·
+                <a href="https://www.linkedin.com/in/diego-aburto-cuevas" target="_blank" rel="noopener">LinkedIn</a> ·
+                <a href="docs/Portafolio-Tecnico-Diego-Aburto.pdf" download>Portafolio PDF</a>
+            </p>
+        </div>
     </footer>
 
-    <!-- Scripts -->
     <script>
-        function calcularPresupuesto() {
-            const m2 = parseFloat(document.getElementById('metraje').value) || 0;
-            const precioM2CLP = parseFloat(document.getElementById('tipoObra').value) || 0;
-            const moneda = document.getElementById('moneda').value;
-            const valorUF = 41162.73; 
-
-            const totalCLP = m2 * precioM2CLP;
-            const resultadoDiv = document.getElementById('resultadoCalc');
-
-            if (moneda === 'UF') {
-                const totalUF = totalCLP / valorUF;
-                resultadoDiv.textContent = `Presupuesto Estimado: ${totalUF.toLocaleString('es-CL', {maximumFractionDigits: 2})} UF*`;
-            } else {
-                resultadoDiv.textContent = `Presupuesto Estimado: $${totalCLP.toLocaleString('es-CL')} CLP*`;
+        // ===== Datos de los 7 Proyectos Reales del Portafolio =====
+        const PROJECTS = [
+            {
+                id: '07',
+                title: 'Amortiguador Helicoidal 3D',
+                category: 'fusion',
+                tag: 'Fusion 360 · Ensamble',
+                short: 'Ensamblaje multicomponente: resorte helicoidal continuo, cuerpo roscado, tuerca dentada de precarga y rótulas terminales.',
+                desc: 'Ensamblaje paramétrico modelado en Autodesk Fusion 360 (Componentes 1, 2 y 3). Combina hélice paramétrica continua, roscado exterior, anillo regulador dentado y terminales con ojal, validando alineación axial y concentricidad.',
+                specs: [
+                    ['Software', 'Autodesk Fusion 360'],
+                    ['Tipo', 'Ensamblaje paramétrico'],
+                    ['Componentes', 'Resorte, rosca, tuerca dentada, ojales'],
+                    ['Lámina PDF', 'Página 09 / 10']
+                ],
+                images: [
+                    'img/portfolio/amortiguador-iso.png',
+                    'img/portfolio/amortiguador-lateral.png',
+                    'img/portfolio/amortiguador-frontal.png'
+                ]
+            },
+            {
+                id: '01',
+                title: 'Soporte Angular — Pletina Plegada 60°',
+                category: 'autocad planimetria',
+                tag: 'AutoCAD · Fabricación',
+                short: 'Plano de fabricación y render 3D de pletina plegada a 60° (150 x 40 mm, espesor 9 mm) con perforaciones Ø8 y Ø14 mm.',
+                desc: 'Plano técnico acotado y modelado volumétrico con chaflanes en AutoCAD. Desarrollo total de 150 mm, ancho 40 mm, base de 58 mm, dos perforaciones Ø8 mm (paso 44 mm) y perforación inferior Ø14 mm.',
+                specs: [
+                    ['Software', 'AutoCAD 2D/3D'],
+                    ['Desarrollo', '150 x 40 mm · e = 9 mm'],
+                    ['Plegado', '60° con perforaciones Ø8 / Ø14'],
+                    ['Lámina PDF', 'Página 03 / 10']
+                ],
+                images: [
+                    'img/portfolio/pletina-plano.png',
+                    'img/portfolio/pletina-3d.png'
+                ]
+            },
+            {
+                id: '02',
+                title: 'Brida Cilíndrica con Nervaduras',
+                category: 'autocad',
+                tag: 'CAD 3D · Ortogonal',
+                short: 'Carcasa cilíndrica sobre placa base cuadrada con pernos de anclaje, orejetas y nervios radiales de refuerzo.',
+                desc: 'Modelado sólido y vistas ortogonales de brida cilíndrica sobre placa cuadrada con cuatro perforaciones esquineras de anclaje. Integra orejeta superior simple, doble orejeta inferior y nervaduras radiales.',
+                specs: [
+                    ['Software', 'AutoCAD 3D'],
+                    ['Elementos', 'Placa base, orejetas y nervios'],
+                    ['Vistas', 'Frontal, perfil e isométrico'],
+                    ['Lámina PDF', 'Página 04 / 10']
+                ],
+                images: [
+                    'img/portfolio/brida-iso.png',
+                    'img/portfolio/brida-frontal.png'
+                ]
+            },
+            {
+                id: '03',
+                title: 'Bloque Mecanizado 40 x 45 mm',
+                category: 'autocad planimetria',
+                tag: 'CAD 3D · Mecanizado',
+                short: 'Cuerpo prismático de precisión 40 x 45 mm con canales semicilíndricos frontales y taladros pasantes.',
+                desc: 'Diseño CAD para operaciones de vaciado y taladrado de precisión (40.0000 x 45.0000 mm). Cuenta con rebajes semicilíndricos frontales, taladros pasantes simétricos y alojamiento lateral transversal.',
+                specs: [
+                    ['Software', 'AutoCAD 3D'],
+                    ['Dimensiones', '40.00 x 45.00 mm'],
+                    ['Operaciones', 'Vaciado curvo y taladrado'],
+                    ['Lámina PDF', 'Página 05 / 10']
+                ],
+                images: [
+                    'img/portfolio/bloque-iso.png',
+                    'img/portfolio/bloque-planta.png'
+                ]
+            },
+            {
+                id: '04',
+                title: 'Tambor Conga — Estudio 26 Duelas',
+                category: 'curva autocad',
+                tag: 'Geometría Curva · CAD',
+                short: 'Estudio geométrico de cuerpo curvo conformado por 26 duelas ensambladas (altura 80 cm, espesor 1 cm).',
+                desc: 'Estudio dimensional y modelado 3D completo de tambor conga compuesto por 26 duelas curvas ensambladas. Control de perfil variable, arco 84.4 cm, flecha 12.5 cm y anchos 2.65 / 5.3 / 3.49 cm.',
+                specs: [
+                    ['Software', 'AutoCAD 2D/3D'],
+                    ['Altura / Arco', '80 cm / 84.4 cm (26 duelas)'],
+                    ['Escala lámina', '1:100 · Unidades en cm'],
+                    ['Lámina PDF', 'Página 06 / 10']
+                ],
+                images: [
+                    'img/portfolio/tambor-3d.png',
+                    'img/portfolio/tambor-estudio-lamina.png'
+                ]
+            },
+            {
+                id: '05',
+                title: 'Tambor Conga — Lámina Constructiva',
+                category: 'curva planimetria',
+                tag: 'Despiece CAD · Taller',
+                short: 'Lámina de taller con vistas ortogonales, vista radial y despiece de duela de 72.00 cm para trazado.',
+                desc: 'Planimetría constructiva de taller para fabricación. Valida ángulos de junta radial, diámetros de cierre y despiece de cada duela (longitud 72.00 cm, anchos 3.5 / 4.7 / 2.00 cm, curvatura 19.22 cm).',
+                specs: [
+                    ['Software', 'AutoCAD 2D/3D'],
+                    ['Longitud', '72.00 cm · 26 duelas'],
+                    ['Aplicación', 'Trazado de plantilla y junta radial'],
+                    ['Lámina PDF', 'Página 07 / 10']
+                ],
+                images: [
+                    'img/portfolio/tambor-elevacion.png',
+                    'img/portfolio/tambor-taller-lamina.png'
+                ]
+            },
+            {
+                id: '06',
+                title: 'Soporte Chumacera Base 120 x 80 mm',
+                category: 'autocad planimetria',
+                tag: 'AutoCAD 3D · Acotado',
+                short: 'Soporte portaeje con base rectangular 120 x 80 mm, 4 fijaciones, nervadura triangular y cilindro hueco.',
+                desc: 'Modelado sólido con nervadura triangular de refuerzo, rebaje inferior central y cilindro superior hueco. Incluye vistas en planta acotada, elevación lateral y perspectiva isométrica sobre grilla.',
+                specs: [
+                    ['Software', 'AutoCAD 3D'],
+                    ['Base', '120.00 x 80.00 mm'],
+                    ['Vistas', 'Isométrico, planta y perfil'],
+                    ['Lámina PDF', 'Página 08 / 10']
+                ],
+                images: [
+                    'img/portfolio/chumacera-iso.png',
+                    'img/portfolio/chumacera-planta.png'
+                ]
             }
-        }
+        ];
 
-        window.onload = calcularPresupuesto;
-        document.getElementById('metraje').addEventListener('input', calcularPresupuesto);
-        document.getElementById('tipoObra').addEventListener('change', calcularPresupuesto);
+        const grid = document.getElementById('portfolioGrid');
+        PROJECTS.forEach((p, idx) => {
+            const card = document.createElement('article');
+            card.className = 'project-card';
+            card.dataset.category = p.category;
+            card.innerHTML = `
+                <div class="project-thumb">
+                    <span class="project-num">${p.id}</span>
+                    <span class="project-zoom"><i class="fa-solid fa-expand"></i></span>
+                    <img src="${p.images[0]}" alt="${p.title}" loading="lazy">
+                </div>
+                <div class="project-body">
+                    <div class="project-tag">${p.tag}</div>
+                    <h3>${p.title}</h3>
+                    <p>${p.short}</p>
+                    <div class="project-footer">
+                        <small>${p.images.length} vista${p.images.length > 1 ? 's' : ''}</small>
+                        <span>Ver ficha →</span>
+                    </div>
+                </div>
+            `;
+            card.addEventListener('click', () => openModal(idx));
+            grid.appendChild(card);
+        });
 
-        document.querySelectorAll('.faq-question').forEach(item => {
-            item.addEventListener('click', () => {
-                const parent = item.parentElement;
-                parent.classList.toggle('active');
+        // ===== Filtros =====
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filter = btn.dataset.filter;
+                document.querySelectorAll('.project-card').forEach(card => {
+                    const cats = card.dataset.category.split(' ');
+                    card.classList.toggle('hidden', filter !== 'all' && !cats.includes(filter));
+                });
             });
         });
 
-        document.getElementById('contactForm').addEventListener('submit', function(e) {
+        // ===== Modal / Lightbox =====
+        const modal = document.getElementById('projectModal');
+        const modalMainImg = document.getElementById('modalMainImg');
+        const modalThumbs = document.getElementById('modalThumbs');
+
+        function openModal(idx) {
+            const p = PROJECTS[idx];
+            document.getElementById('modalTag').textContent = p.tag;
+            document.getElementById('modalTitle').textContent = `${p.id} · ${p.title}`;
+            document.getElementById('modalDesc').textContent = p.desc;
+            document.getElementById('modalSpecs').innerHTML = p.specs
+                .map(([k, v]) => `<div><span>${k}</span><strong>${v}</strong></div>`)
+                .join('');
+            modalMainImg.src = p.images[0];
+            modalMainImg.alt = p.title;
+            modalThumbs.innerHTML = '';
+            p.images.forEach((src, i) => {
+                const t = document.createElement('img');
+                t.src = src;
+                t.alt = `${p.title} vista ${i + 1}`;
+                if (i === 0) t.classList.add('active');
+                t.addEventListener('click', () => {
+                    modalMainImg.src = src;
+                    modalThumbs.querySelectorAll('img').forEach(x => x.classList.remove('active'));
+                    t.classList.add('active');
+                });
+                modalThumbs.appendChild(t);
+            });
+            modal.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('modalClose').addEventListener('click', closeModal);
+        modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+        // ===== Mobile Nav =====
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+        menuToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+        navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+        // ===== Estimador CLP / UF =====
+        function calcularPresupuesto() {
+            const m2 = Math.max(0, parseFloat(document.getElementById('metraje').value) || 0);
+            const precioM2 = parseFloat(document.getElementById('tipoObra').value) || 0;
+            const moneda = document.getElementById('moneda').value;
+            const valorUF = 41162.73;
+            const totalCLP = m2 * precioM2;
+            const el = document.getElementById('resultadoCalc');
+            el.textContent = moneda === 'UF'
+                ? `${(totalCLP / valorUF).toLocaleString('es-CL', { maximumFractionDigits: 2 })} UF*`
+                : `$${totalCLP.toLocaleString('es-CL')} CLP*`;
+        }
+        document.getElementById('metraje').addEventListener('input', calcularPresupuesto);
+        document.getElementById('tipoObra').addEventListener('change', calcularPresupuesto);
+        document.getElementById('moneda').addEventListener('change', calcularPresupuesto);
+        calcularPresupuesto();
+
+        // ===== Copiar Email =====
+        document.getElementById('copyEmailBtn').addEventListener('click', async () => {
+            const label = document.getElementById('copyEmailLabel');
+            try {
+                await navigator.clipboard.writeText('aburtodiego29@gmail.com');
+                label.textContent = '¡Correo copiado!';
+            } catch {
+                label.textContent = 'aburtodiego29@gmail.com';
+            }
+            setTimeout(() => { label.textContent = 'Copiar correo al portapapeles'; }, 2400);
+        });
+
+        // ===== Enviar mensaje real por WhatsApp =====
+        document.getElementById('waQuickForm').addEventListener('submit', e => {
             e.preventDefault();
-            const responseDiv = document.getElementById('formResponse');
-            responseDiv.style.color = '#16a34a';
-            responseDiv.textContent = '¡Mensaje enviado con éxito! Nos pondremos en contacto pronto.';
-            document.getElementById('contactForm').reset();
+            const name = document.getElementById('senderName').value.trim();
+            const msg = document.getElementById('senderMsg').value.trim();
+            const text = encodeURIComponent(`Hola Diego, soy ${name}. Vi tu portafolio web.\n\n${msg}`);
+            window.open(`https://wa.me/56944089571?text=${text}`, '_blank', 'noopener');
         });
     </script>
 </body>
